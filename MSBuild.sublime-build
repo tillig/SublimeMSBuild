@@ -1,7 +1,7 @@
 {
-	"cmd": ["msbuild", "$file"],
+	"cmd": ["msbuild", "/m", "$file"],
 	"working_dir": "${file_path:${folder}}",
-	"file_regex": "^\\s*(.+?)\\(([0-9]+),?([0-9]+)?\\):\\s*(.*) \\[",
+	"file_regex": "^\\s*\\d*>\\s*(.+?)\\(([0-9]+),?([0-9]+)?\\):\\s*(.*) \\[",
 	"shell": true,
 	"selector": "source.msbuild",
 	"windows":
